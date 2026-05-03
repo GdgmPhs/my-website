@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/my-website/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="张三的个人品牌站，聚焦项目作品、现代 Web 体验与 AI 时代的个人品牌表达。" />
+    <meta name="author" content="张三" />
+    <meta name="application-name" content="张三 Personal Website" />
+    <meta name="robots" content="index, follow" />
+    <title>张三 | Frontend Engineer | Personal Website</title>
+    <script>
+      (() => {
+        const storageKey = 'my-website-theme'
+
+        try {
+          const savedTheme = window.localStorage.getItem(storageKey)
+          const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches
+            ? 'dark'
+            : 'light'
+          const theme = savedTheme === 'dark' || savedTheme === 'light'
+            ? savedTheme
+            : systemTheme
+
+          document.documentElement.classList.toggle('dark', theme === 'dark')
+          document.documentElement.style.colorScheme = theme
+        } catch {
+          document.documentElement.classList.remove('dark')
+          document.documentElement.style.colorScheme = 'light'
+        }
+      })()
+    </script>
+    <script type="module" crossorigin src="/my-website/assets/index-BjWDAeZ_.js"></script>
+    <link rel="stylesheet" crossorigin href="/my-website/assets/index-BATrOagk.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
